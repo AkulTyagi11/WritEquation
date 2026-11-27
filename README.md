@@ -2,7 +2,7 @@
 
 An interactive, AI-powered Math Notes canvas and visual calculator inspired by iPadOS Apple Math Notes. Draw mathematical expressions, algebraic equations, geometric word problems, and abstract diagrams directly on the canvas, and let Google Gemini Vision solve them in real time with beautiful draggable LaTeX results.
 
-![WritEquation Screenshot](src/assets/calculator.jpg)
+![WritEquation Screenshot](src/assets/equations.jpg)
 
 ---
 
